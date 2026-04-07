@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7103209142714027177
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2016949418695047645}
+  - component: {fileID: -3705667689843633609}
+  m_Layer: 0
+  m_Name: EnemySpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2016949418695047645
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7103209142714027177}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-3705667689843633609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7103209142714027177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa42ed56cc83ec34f840b9916289906e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  grid: {fileID: 0}
+  enemyPrefab: {fileID: 0}
+  StageEnter: {fileID: 11400000, guid: 5eaaa4e1395a3f842afdf305a21d5ee2, type: 2}
+  StageReset: {fileID: 11400000, guid: f7f2074f3fa716c40b8d51c7cf09209b, type: 2}
+  StageExit: {fileID: 11400000, guid: 56044430849abe24f943c9eb38e274ee, type: 2}
+  gridScale: 2
+  LevelRoot: {fileID: 11400000, guid: e3473cb78bc8de947ae2501ab4211b1f, type: 2}
+  WiggleOffset1: {x: 0, y: 0.5}
+  WiggleOffset2: {x: 0, y: -0.5}
+  ParentBase: {fileID: 0}
+  DeadMoveSpeed: 10
+  ReleaseMoveSpeed: 2
+  IsHoldingGhost: 0
+  IsHoldCell: 0
+  WaitingOnGhost: 0
+  Child: {fileID: 0}
